@@ -18,4 +18,6 @@ Let's say the token lifetime can be extended, but its entire lifetime will be ne
 
 Finally, `RefreshToken.AbsoluteRefreshTokenLifetime` doesn't involve sliding expiration, so the `SlidingRefreshTokenLifetime `is not used. The refresh token will be valid for `AbsoluterefreshTokenLifetime` after it was created.
 
+Corresponding Client properties  are described in [Client-Token section in documentation](https://identityserver4.readthedocs.io/en/release/reference/client.html#token)
+
 Sourced from  [Clarification regarding Refresh Token lifetimes #2411](https://github.com/IdentityServer/IdentityServer3/issues/2411#issuecomment-171483658)  

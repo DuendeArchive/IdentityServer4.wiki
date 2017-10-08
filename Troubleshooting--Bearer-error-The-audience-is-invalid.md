@@ -26,7 +26,8 @@ To avoid the error, Audience should be consistently added in 4 places
                 `ApiSecret = "MyApiSecret"`  
             `};`  
 
-	3.    In IdentityServer \IdentityServerHost\Configuration\Clients.cs (or corresponding Clients entry in the database) 
+3.    In IdentityServer \IdentityServerHost\Configuration\Clients.cs (or corresponding Clients entry in the database) in AllowedScopes property
+
 	    ` var client = new Client`  
 	            `{`  
 	                `ClientId = clientId,`  
@@ -35,10 +36,10 @@ To avoid the error, Audience should be consistently added in 4 places
 	                `{`
 	                    `IdentityServerConstants.StandardScopes.OpenId,`  
 	                    `IdentityServerConstants.StandardScopes.Profile,`  
-	                    `//IdentityServerConstants.StandardScopes.Email,`  
-	                    `IdentityServerConstants.StandardScopes.OfflineAccess,`
-	                    `"MyApi",`
-	                  `},`
+	                    `//IdentityServerConstants.StandardScopes.Email,`    
+	                    `IdentityServerConstants.StandardScopes.OfflineAccess,`   
+	                    `"MyApi",`  
+	                  `},`  
 	            `};`
 	
 	4.In IdentityServer \IdentityServerHost\Configuration\Resources.cs (or corresponding ApiResource entry in the database) 
